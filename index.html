@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="description" content="Une bibliothèque d'histoires à lire à son rythme.">
+  <title>Dys'Lecture</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./livres.js"></script>
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="top">
+    <a class="brand" href="#bibliotheque" aria-label="Dys'Lecture, bibliothèque"><img src="./icon-192.png" alt="" width="42" height="42"><span>Dys’Lecture<small>Lire à son rythme.</small></span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#bibliotheque" id="nav-library">Bibliothèque</a>
+      <button id="settings-toggle" type="button" aria-expanded="false" aria-controls="settings">⚙ Réglages</button>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="settings" class="settings panel" hidden aria-labelledby="settings-title">
+      <div class="section-head"><h2 id="settings-title">Confort de lecture</h2><button id="reset" class="quiet">Réinitialiser</button></div>
+      <div class="settings-grid">
+        <label>Police <select id="font"><option value="Arial">Arial</option><option value="Verdana">Verdana</option><option value="Tahoma">Tahoma</option><option value="system-ui">Police du système</option></select></label>
+        <label>Taille du texte <output id="size-value"></output><input id="size" type="range" min="16" max="36" step="1"></label>
+        <label>Interligne <output id="line-value"></output><input id="line" type="range" min="1.4" max="2.6" step=".1"></label>
+        <label>Espacement des lettres <output id="letter-value"></output><input id="letter" type="range" min="0" max=".14" step=".01"></label>
+        <label>Couleur du fond <select id="theme"><option value="cream">Crème</option><option value="white">Blanc</option><option value="blue">Bleu doux</option><option value="green">Vert doux</option><option value="dark">Sombre</option></select></label>
+        <label>Vitesse de la voix <output id="rate-value"></output><input id="rate" type="range" min=".65" max="1.35" step=".05"></label>
+        <label class="check"><input id="highlight" type="checkbox"> Surligner le paragraphe lu</label>
+      </div>
+      <p class="sample" id="sample">Chaque histoire commence par un premier mot. Lis à ton rythme.</p>
+    </section>
+    <section id="library-view" aria-labelledby="library-title">
+      <div class="intro"><p class="eyebrow">Ta bibliothèque</p><h1 id="library-title" tabindex="-1">Une histoire à la fois.</h1><p>Choisis un livre et adapte la lecture à tes préférences.</p></div>
+      <div class="section-head"><h2>Les histoires</h2><span id="book-count" class="muted"></span></div>
+      <div id="book-list" class="book-list"></div>
+      <aside class="install panel"><div><h2>Emporte tes histoires</h2><p id="install-help">Sur iPhone : dans Safari, touche Partager, puis « Sur l’écran d’accueil ». Sur PC, utilise l’option d’installation de Chrome ou Edge si elle est proposée.</p></div><button id="install-button" class="primary" hidden>Installer l’application</button></aside>
+    </section>
+    <section id="reader-view" hidden aria-labelledby="chapter-title">
+      <a class="back" href="#bibliotheque">← Bibliothèque</a>
+      <div class="reader-head"><div><p id="book-name" class="eyebrow"></p><h1 id="chapter-title" tabindex="-1"></h1></div><label class="chapter-label">Chapitre <select id="chapter-select"></select></label></div>
+      <div class="progress-label"><span id="reading-progress"></span><span id="book-progress"></span></div>
+      <progress id="progress" max="100" value="0" aria-label="Progression du chapitre"></progress>
+      <div class="audio-bar panel" aria-label="Lecture audio">
+        <button id="play" class="primary">▶ Écouter</button><button id="pause" disabled>Pause</button><button id="stop" disabled>Arrêter</button>
+        <span id="audio-status" role="status">Lecture audio en français</span>
+      </div>
+      <article id="story" class="reading panel" aria-label="Texte du chapitre"></article>
+      <div class="chapter-actions"><button id="prev" class="quiet">← Précédent</button><button id="complete" class="primary">Terminer le chapitre</button><button id="next" class="quiet">Suivant →</button></div>
+      <p id="end-note" role="status"></p>
+    </section>
+  </main>
+  <footer><span>Dys’Lecture</span><span>Sans compte · Progression sur cet appareil</span></footer>
+  <noscript>Active JavaScript pour utiliser les réglages et la bibliothèque.</noscript>
+</body>
+</html>
