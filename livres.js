@@ -1,5 +1,4 @@
-// Ajoute tes chapitres et tes romans ici.
-// Chaque roman doit avoir un id unique. Chaque paragraphe est séparé par une ligne vide.
+
 const LIVRES = [
   {
     id: "numero-17",
@@ -85,9 +84,91 @@ Le numéro était inconnu.
 Emma leva les yeux vers la maison.
 
 Comment cette personne savait-elle qu'elle venait de lire la lettre ?`
+      },
+      {
+        titre: "La maison abandonnée",
+        texte: `Emma avait très mal dormi.
+
+Toute la nuit, elle avait pensé à la lettre et à cette étrange lumière.
+
+Le lendemain matin, Lucas arriva chez elle.
+
+— Alors, montre-moi cette lettre.
+
+Emma sortit l'enveloppe noire de sa poche.
+
+Lucas l'examina avec attention.
+
+— Tu crois que c'est une mauvaise blague ?
+
+— Je ne sais pas.
+
+Emma avait montré le message à sa mère la veille. Celle-ci lui avait demandé de ne pas répondre.
+
+Les deux amis partirent observer la maison depuis le trottoir.
+
+Le ciel était gris. De grandes feuilles mortes recouvraient le jardin.
+
+Sur le portail, le numéro 17 était presque effacé.
+
+— Regarde ! dit Lucas.
+
+Une vieille dame se tenait devant la maison voisine.
+
+Elle semblait les observer.
+
+Emma s'approcha pour lui poser une question.
+
+— Bonjour, madame. Vous connaissez l'histoire de cette maison ?
+
+La vieille dame regarda Emma avec surprise.
+
+— Comment t'appelles-tu ?
+
+— Emma.
+
+La dame resta silencieuse quelques secondes.
+
+— Tu ressembles beaucoup à ta grand-mère.
+
+Emma fronça les sourcils.
+
+— Vous la connaissiez ?
+
+— Très bien, même.
+
+La vieille dame retourna chez elle. Quelques instants plus tard, elle revint avec une photographie.
+
+On y voyait trois personnes devant le numéro 17.
+
+Emma reconnut immédiatement sa grand-mère.
+
+Mais une autre personne attira son attention.
+
+C'était une jeune femme qui ressemblait étrangement à sa mère.
+
+— Cette photo a été prise juste avant la fermeture de la maison, expliqua la vieille dame.
+
+Emma retourna la photographie.
+
+Une date était inscrite au dos.
+
+En dessous, quelques mots avaient été écrits à la main.
+
+« Ne jamais oublier la promesse. »
+
+— Quelle promesse ? demanda Lucas.
+
+La vieille dame baissa les yeux.
+
+— Ce n'est pas à moi de vous le dire.
+
+Elle leur confia la photographie avant de rentrer chez elle.
+
+Emma regarda une dernière fois la maison.
+
+Pourquoi sa mère ne lui avait-elle jamais parlé de cet endroit ?`
       }
-      // Pour ajouter le chapitre 2, place une virgule après l'accolade ci-dessus,
-      // puis ajoute { titre: "La maison abandonnée", texte: `Ton texte...` }
     ]
   }
 ];
